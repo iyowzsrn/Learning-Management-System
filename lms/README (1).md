@@ -13,40 +13,10 @@ A personal learning management system that runs entirely in your browser. No log
 - **Personalize:** light, dark (black), or auto theme; accent color; course name.
 - **Backup:** export everything (including uploaded files) to one file, and import it back.
 
-## Files
-
-```
-study-space/
-├── index.html   the page structure
-├── style.css    all styling
-├── script.js    all behavior (saving, uploads, streak, backup)
-└── README.md    this file
-```
-
-Keep the first three files in the same folder. `index.html` loads the other two.
 
 ## Run it on your computer
 
 Double-click `index.html` to open it in your browser. That is all.
-
-## Host it on Vercel
-
-Vercel serves it as a static site, so there is nothing to build.
-
-**Option A: through GitHub**
-
-1. Put the `study-space` files in a GitHub repository, with `index.html` at the top level of the repository.
-2. In Vercel, choose **Add New → Project** and import the repository.
-3. Set **Framework Preset** to **Other**. Leave the build command and output directory empty.
-4. Click **Deploy**.
-
-**Option B: with the Vercel CLI**
-
-1. Install it with `npm i -g vercel`.
-2. Open a terminal inside the `study-space` folder and run `vercel`.
-3. Answer the prompts, accepting the defaults.
-
-Every time you update the files and redeploy, the same address keeps working.
 
 ## How your data is stored
 
