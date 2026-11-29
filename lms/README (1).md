@@ -1,4 +1,4 @@
-# My Study Space
+# Archivio: Personal LMS
 
 A personal learning management system that runs entirely in your browser. No login, no server, no database. It is built for one person: you.
 
